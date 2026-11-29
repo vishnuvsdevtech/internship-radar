@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28 11:28 IST",
- "updated_iso": "2026-11-28T11:28:11.945799+05:30",
+ "updated": "2026-11-29 17:57 IST",
+ "updated_iso": "2026-11-29T17:57:56.819112+05:30",
  "counts": {
-  "total": 86,
-  "internships": 29,
-  "kochi": 48
+  "total": 90,
+  "internships": 31,
+  "kochi": 49
  },
  "jobs": [
   {
@@ -349,6 +349,22 @@
    "snippet": ""
   },
   {
+   "title": "Full-stack Developer Intern",
+   "company": "Thundertribes",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-29",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thundertribes-4494282196",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineer Intern",
    "company": "Weekday (YC W21)",
    "location": "Bengaluru, Karnataka, India",
@@ -360,6 +376,22 @@
    "posted": "2026-11-20",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Open Source Community & Developer Advocate Intern",
+   "company": "Othor AI",
+   "location": "Bangalore Urban, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-29",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/open-source-community-developer-advocate-intern-at-othor-ai-4495377847",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -613,9 +645,9 @@
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-11-27",
+   "posted": "2026-11-29",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4495580666",
+   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4496067441",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -879,6 +911,22 @@
    "snippet": ""
   },
   {
+   "title": "Senior Hardware Design Engineer",
+   "company": "Masrap Technologies Pvt Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-28",
+   "last_date": "15 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/568/27073",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "QA Lead (5\u20138 Years Experience with at least 2+ years of experience in lead role)",
    "company": "Empay Software Solutions Private Limited",
    "location": "Infopark, Kochi",
@@ -936,24 +984,8 @@
     "Other"
    ],
    "posted": "2026-11-27",
-   "last_date": "28 Nov 2026",
+   "last_date": "29 Nov 2026",
    "url": "https://infopark.in/company-jobs/details/312/27044",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Senior Application Security Engineer",
-   "company": "Mozilor Technologies Pvt. Ltd.",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-27",
-   "last_date": "28 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/333/27037",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1071,22 +1103,6 @@
    "snippet": ""
   },
   {
-   "title": "Technical Support Engineer",
-   "company": "Airpay Financial Technologies Pvt. Ltd",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-25",
-   "last_date": "27 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/267/27016",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Senior / Lead Automation Engineer",
    "company": "Techversant Infotech Pvt Ltd",
    "location": "Infopark, Kochi",
@@ -1098,6 +1114,38 @@
    "posted": "2026-11-20",
    "last_date": "01 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/85/26928",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Application Security Engineer",
+   "company": "Mozilor Technologies Pvt. Ltd.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-27",
+   "last_date": "28 Nov 2026",
+   "url": "https://infopark.in/company-jobs/details/333/27037",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Technical Support Engineer",
+   "company": "Airpay Financial Technologies Pvt. Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-25",
+   "last_date": "27 Nov 2026",
+   "url": "https://infopark.in/company-jobs/details/267/27016",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1354,6 +1402,22 @@
    "posted": "2026-11-16",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/android-developer-at-quest-global-4490614545",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Frontend Engineer- II",
+   "company": "Blitz",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-20",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-frontend-engineer-ii-at-blitz-4491808735",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
