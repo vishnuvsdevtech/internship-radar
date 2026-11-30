@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29 17:57 IST",
- "updated_iso": "2026-11-29T17:57:56.819112+05:30",
+ "updated": "2026-11-30 10:04 IST",
+ "updated_iso": "2026-11-30T10:04:07.808229+05:30",
  "counts": {
-  "total": 90,
-  "internships": 31,
+  "total": 91,
+  "internships": 32,
   "kochi": 49
  },
  "jobs": [
@@ -349,22 +349,6 @@
    "snippet": ""
   },
   {
-   "title": "Full-stack Developer Intern",
-   "company": "Thundertribes",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-29",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thundertribes-4494282196",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineer Intern",
    "company": "Weekday (YC W21)",
    "location": "Bengaluru, Karnataka, India",
@@ -408,6 +392,38 @@
    "posted": "2026-11-19",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/moonshot-internship-ai-engineer-decision-engine-fast-track-to-ft-role-at-unloq%C2%AE-4492729642",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineering Intern",
+   "company": "GE Vernova",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-25",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-at-ge-vernova-4494953039",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Full-stack Developer Intern",
+   "company": "Thundertribes",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-29",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thundertribes-4494282196",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -911,6 +927,38 @@
    "snippet": ""
   },
   {
+   "title": "Sr.DevSecOps Engineer",
+   "company": "2Base Technologies Pvt Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "30 Nov 2026",
+   "url": "https://infopark.in/company-jobs/details/312/27083",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Application Security Engineer",
+   "company": "Mozilor Technologies Pvt. Ltd.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "01 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/333/27081",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Senior Hardware Design Engineer",
    "company": "Masrap Technologies Pvt Ltd",
    "location": "Infopark, Kochi",
@@ -970,22 +1018,6 @@
    "posted": "2026-11-27",
    "last_date": "27 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/378/27053",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Sr.DevSecOps Engineer",
-   "company": "2Base Technologies Pvt Ltd",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-27",
-   "last_date": "29 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/312/27044",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1055,22 +1087,6 @@
    "snippet": ""
   },
   {
-   "title": "Senior Linux System Engineer",
-   "company": "Armia Systems Pvt. Ltd",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-23",
-   "last_date": "29 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/3/26976",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Data Engineer \u2013 Data Pipelines & Orchestration",
    "company": "AVENTUS INFORMATICS",
    "location": "Infopark, Kochi",
@@ -1103,6 +1119,22 @@
    "snippet": ""
   },
   {
+   "title": "Senior Linux System Engineer",
+   "company": "Armia Systems Pvt. Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-23",
+   "last_date": "29 Nov 2026",
+   "url": "https://infopark.in/company-jobs/details/3/26976",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Senior / Lead Automation Engineer",
    "company": "Techversant Infotech Pvt Ltd",
    "location": "Infopark, Kochi",
@@ -1114,22 +1146,6 @@
    "posted": "2026-11-20",
    "last_date": "01 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/85/26928",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Senior Application Security Engineer",
-   "company": "Mozilor Technologies Pvt. Ltd.",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-27",
-   "last_date": "28 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/333/27037",
    "source": "Infopark",
    "email": "",
    "snippet": ""
