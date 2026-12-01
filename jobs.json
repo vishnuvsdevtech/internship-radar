@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30 10:04 IST",
- "updated_iso": "2026-11-30T10:04:07.808229+05:30",
+ "updated": "2026-12-01 23:43 IST",
+ "updated_iso": "2026-12-01T23:43:23.117742+05:30",
  "counts": {
-  "total": 91,
-  "internships": 32,
-  "kochi": 49
+  "total": 101,
+  "internships": 34,
+  "kochi": 54
  },
  "jobs": [
   {
@@ -87,6 +87,23 @@
    "source": "Infopark (pinned)",
    "email": "hr@aventusinformatics.com",
    "snippet": "About the Role: We are seeking motivated and self-driven Python Django Interns who are confident in their technical foundation and excited to contribute to real-world projects. This internship offers a chance to work alongside exp"
+  },
+  {
+   "title": "Junior Software Engineer Intern- AI ML",
+   "company": "Tranzmeo",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "06 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/157/27105",
+   "source": "Infopark",
+   "email": "hr@tranzmeo.com",
+   "snippet": "Responsibilities \u2022 Assist in the development and implementation of AI and Machine Learning models. \u2022 Support data preprocessing, feature engineering, model training, and evaluation activities. \u2022 Collaborate with senior engineers a",
+   "type_intern_mention": true
   },
   {
    "title": "SOFTWARE DEVELOPMENT \u2013 INTERNSHIP & ON-THE-JOB TRAINING PROGRAM",
@@ -237,6 +254,22 @@
    "snippet": "Job overview We are looking for freshers who are passionate about exploring opportunities and overcoming challenges to join our development team as Junior Developers / Developer Trainees. You will learn to build and maintain web a"
   },
   {
+   "title": "Full Stack Developer Intern",
+   "company": "Valoriz Digital Pvt. Ltd.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Internship",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "02 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/410/27098",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineer Intern",
    "company": "TechTaliya Informatics Pvt. Ltd.",
    "location": "Infopark, Kochi",
@@ -285,38 +318,6 @@
    "snippet": ""
   },
   {
-   "title": "Backend Intern",
-   "company": "Convin",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-27",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/backend-intern-at-convin-4495096028",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Software Engineering Internship \u2013 SI & Open-Source Construction Ecosystem",
-   "company": "JERRNI",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-27",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineering-internship-%E2%80%93-si-open-source-construction-ecosystem-at-jerrni-4495355051",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineering Intern",
    "company": "Isomorph AI",
    "location": "Bengaluru, Karnataka, India",
@@ -328,22 +329,6 @@
    "posted": "2026-11-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-at-isomorph-ai-4494332025",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Backend Engineering Intern",
-   "company": "Fam",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-26",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/backend-engineering-intern-at-fam-4495266686",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -408,6 +393,54 @@
    "posted": "2026-11-25",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-at-ge-vernova-4494953039",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Backend Intern",
+   "company": "Convin",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-27",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/backend-intern-at-convin-4495096028",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineering Internship \u2013 SI & Open-Source Construction Ecosystem",
+   "company": "JERRNI",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-27",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineering-internship-%E2%80%93-si-open-source-construction-ecosystem-at-jerrni-4495355051",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Backend Engineering Intern",
+   "company": "Fam",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-26",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/backend-engineering-intern-at-fam-4495266686",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -605,6 +638,22 @@
    "snippet": "is seeking a Software Engineer to develop and maintain scalable backend applications, build REST APIs, and integrate AI/ML technologies. The role requires strong Python, Django, and database skills, along with problem-solving abil"
   },
   {
+   "title": "Associate Software Engineer / Junior Software Developer",
+   "company": "Saaki Argus and Averil Consulting",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "city": "Trivandrum",
+   "type": "Junior",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-junior-software-developer-at-saaki-argus-and-averil-consulting-4496345488",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "AI Solutions Architect - Junior AI Engineer",
    "company": "Napster Corp.",
    "location": "Thiruvananthapuram, Kerala, India",
@@ -629,7 +678,7 @@
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-11-23",
+   "posted": "2026-11-30",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
    "source": "LinkedIn",
@@ -653,6 +702,22 @@
    "snippet": ""
   },
   {
+   "title": "Senior Software Engineer (Flutter)",
+   "company": "PlaySimple Games",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-flutter-at-playsimple-games-4495918756",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Mobile Software Developer - Flutter",
    "company": "Flexiple",
    "location": "Bengaluru, Karnataka, India",
@@ -661,9 +726,9 @@
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-11-29",
+   "posted": "2026-12-01",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4496067441",
+   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4496593711",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -685,6 +750,22 @@
    "snippet": ""
   },
   {
+   "title": "Lead Frontend Developer - Flutter",
+   "company": "HDFC Bank",
+   "location": "Greater Bengaluru Area",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/lead-frontend-developer-flutter-at-hdfc-bank-4494500847",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "SOFTWARE ENGINEER \u2013 Flutter Developer | UI Development OR GoLang Backend",
    "company": "Extreme Networks",
    "location": "Bangalore Urban, Karnataka, India",
@@ -696,6 +777,23 @@
    "posted": "2026-11-25",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-flutter-developer-ui-development-or-golang-backend-at-extreme-networks-4494909676",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutter & React Developer",
+   "company": "Truelancer Staffing",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-01",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4496738023",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -797,6 +895,22 @@
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
+  },
+  {
+   "title": "Senior Full Stack Engineer (Java & Angular) 10+ years (Fulltime)",
+   "company": "Art Technology and Software.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-12-01",
+   "last_date": "03 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/4/27116",
+   "source": "Infopark",
+   "email": "art-hr@artechsoft.com",
+   "snippet": "About the Role Language English (Dutch a bonus) We are looking for a Senior Full Stack Engineer to join our client's product team, working closely with Product, UX, QA and fellow engineers. You will own features end to end, from d"
   },
   {
    "title": "Software Engineers /Senior Software Developers \u2013 ASP.Net Core, Vue.JS, MongoDB",
@@ -935,9 +1049,41 @@
    "stack": [
     "Other"
    ],
+   "posted": "2026-12-01",
+   "last_date": "01 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/312/27107",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Data Science Team Lead",
+   "company": "Tranzmeo",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
    "posted": "2026-11-30",
-   "last_date": "30 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/312/27083",
+   "last_date": "11 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/157/27103",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Test Automation Lead",
+   "company": "Experion Technologies",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "14 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/103/27092",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1371,6 +1517,22 @@
    "last_date": "22 Nov 2026",
    "url": "https://infopark.in/company-jobs/details/378/26805",
    "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer - Mobile App Development",
+   "company": "YouTrip",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-mobile-app-development-at-youtrip-4496316150",
+   "source": "LinkedIn",
    "email": "",
    "snippet": ""
   },
