@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01 23:43 IST",
- "updated_iso": "2026-12-01T23:43:23.117742+05:30",
+ "updated": "2026-12-02 13:35 IST",
+ "updated_iso": "2026-12-02T13:35:14.680659+05:30",
  "counts": {
-  "total": 101,
-  "internships": 34,
-  "kochi": 54
+  "total": 108,
+  "internships": 36,
+  "kochi": 58
  },
  "jobs": [
   {
@@ -382,6 +382,38 @@
    "snippet": ""
   },
   {
+   "title": "Forward Deployed Engineering Intern",
+   "company": "Isomorph AI",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-24",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineering-intern-at-isomorph-ai-4494324451",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern Bachelors Software Eng",
+   "company": "Honeywell Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-25",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-bachelors-software-eng-at-honeywell-technologies-4494614099",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineering Intern",
    "company": "GE Vernova",
    "location": "Bengaluru, Karnataka, India",
@@ -670,6 +702,22 @@
    "snippet": ""
   },
   {
+   "title": "Python Developer",
+   "company": "e-KHOOL",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "city": "Trivandrum",
+   "type": "Full-time",
+   "stack": [
+    "Python"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/python-developer-at-e-khool-4497299636",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Flutter Developer",
    "company": "Scapia",
    "location": "Bengaluru, Karnataka, India",
@@ -726,9 +774,9 @@
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4496593711",
+   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4497614160",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -791,9 +839,9 @@
     "Flutter",
     "Full-stack"
    ],
-   "posted": "2026-12-01",
+   "posted": "2026-12-02",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4496738023",
+   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4497287914",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -895,6 +943,22 @@
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
+  },
+  {
+   "title": "Sr Software Engineer:Required Experience 5+ years",
+   "company": "Tech Mahindra",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "02 Jan 2027",
+   "url": "https://infopark.in/company-jobs/details/569/27132",
+   "source": "Infopark",
+   "email": "Sreekanth.pillai@techmahindra.com",
+   "snippet": "is seeking a Sr. Software Engineer for its Kochi office to deliver Oracle consulting, implementation, enhancement, and support services aligned to customer requirements and platform best practices. Key Responsibilities \u2022 Perform r"
   },
   {
    "title": "Senior Full Stack Engineer (Java & Angular) 10+ years (Fulltime)",
@@ -1041,7 +1105,23 @@
    "snippet": ""
   },
   {
-   "title": "Sr.DevSecOps Engineer",
+   "title": "Oracle APEX Developer APEX AI:Required Experience 6+ years",
+   "company": "Tech Mahindra",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "02 Jan 2027",
+   "url": "https://infopark.in/company-jobs/details/569/27131",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Sr.DevOps Engineer",
    "company": "2Base Technologies Pvt Ltd",
    "location": "Infopark, Kochi",
    "city": "Kochi",
@@ -1049,9 +1129,25 @@
    "stack": [
     "Other"
    ],
-   "posted": "2026-12-01",
-   "last_date": "01 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/312/27107",
+   "posted": "2026-12-02",
+   "last_date": "02 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/312/27120",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Test Engineer (Test Automation & AI-Enabled Testing) - 4+ Years",
+   "company": "Thinkpalm Technologies Pvt.Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "25 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/49/27119",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1089,22 +1185,6 @@
    "snippet": ""
   },
   {
-   "title": "Senior Application Security Engineer",
-   "company": "Mozilor Technologies Pvt. Ltd.",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-30",
-   "last_date": "01 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/333/27081",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Senior Hardware Design Engineer",
    "company": "Masrap Technologies Pvt Ltd",
    "location": "Infopark, Kochi",
@@ -1116,22 +1196,6 @@
    "posted": "2026-11-28",
    "last_date": "15 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/568/27073",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "QA Lead (5\u20138 Years Experience with at least 2+ years of experience in lead role)",
-   "company": "Empay Software Solutions Private Limited",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-27",
-   "last_date": "01 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/251/27061",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1196,6 +1260,54 @@
    "posted": "2026-11-25",
    "last_date": "07 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/103/27012",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Sr.DevSecOps Engineer",
+   "company": "2Base Technologies Pvt Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-01",
+   "last_date": "01 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/312/27107",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Application Security Engineer",
+   "company": "Mozilor Technologies Pvt. Ltd.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "01 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/333/27081",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "QA Lead (5\u20138 Years Experience with at least 2+ years of experience in lead role)",
+   "company": "Empay Software Solutions Private Limited",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-27",
+   "last_date": "01 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/251/27061",
    "source": "Infopark",
    "email": "",
    "snippet": ""
