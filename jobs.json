@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02 13:35 IST",
- "updated_iso": "2026-12-02T13:35:14.680659+05:30",
+ "updated": "2026-12-03 23:26 IST",
+ "updated_iso": "2026-12-03T23:26:16.741281+05:30",
  "counts": {
-  "total": 108,
-  "internships": 36,
-  "kochi": 58
+  "total": 119,
+  "internships": 37,
+  "kochi": 64
  },
  "jobs": [
   {
@@ -254,22 +254,6 @@
    "snippet": "Job overview We are looking for freshers who are passionate about exploring opportunities and overcoming challenges to join our development team as Junior Developers / Developer Trainees. You will learn to build and maintain web a"
   },
   {
-   "title": "Full Stack Developer Intern",
-   "company": "Valoriz Digital Pvt. Ltd.",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Internship",
-   "stack": [
-    "Full-stack"
-   ],
-   "posted": "2026-11-30",
-   "last_date": "02 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/410/27098",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineer Intern",
    "company": "TechTaliya Informatics Pvt. Ltd.",
    "location": "Infopark, Kochi",
@@ -284,6 +268,22 @@
    "source": "Infopark (pinned)",
    "email": "info@techtaliya.com",
    "snippet": "Software Engineer Intern Job Title: Software Engineer Intern Location: Infopark, Kochi Company: TechTaliya Informatics Pvt. Ltd. Position Type: Internship (6 months) Internship Summary: TechTaliya Informatics Pvt. Ltd. is looking "
+  },
+  {
+   "title": "Full Stack Developer Intern",
+   "company": "Valoriz Digital Pvt. Ltd.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Internship",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "02 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/410/27098",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
   },
   {
    "title": "Flutter Developer Intern",
@@ -342,7 +342,7 @@
    "stack": [
     "Other"
    ],
-   "posted": "2026-11-20",
+   "posted": "2026-12-02",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357",
    "source": "LinkedIn",
@@ -350,17 +350,33 @@
    "snippet": ""
   },
   {
-   "title": "Open Source Community & Developer Advocate Intern",
-   "company": "Othor AI",
-   "location": "Bangalore Urban, Karnataka, India",
+   "title": "Software Intern",
+   "company": "Thales",
+   "location": "Bengaluru, Karnataka, India",
    "city": "Bangalore",
    "type": "Internship",
    "stack": [
     "Other"
    ],
-   "posted": "2026-11-29",
+   "posted": "2026-12-02",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/open-source-community-developer-advocate-intern-at-othor-ai-4495377847",
+   "url": "https://in.linkedin.com/jobs/view/software-intern-at-thales-4489615629",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Bluebex",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4497118954",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -393,6 +409,22 @@
    "posted": "2026-11-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineering-intern-at-isomorph-ai-4494324451",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Open Source Community & Developer Advocate Intern",
+   "company": "Othor AI",
+   "location": "Bangalore Urban, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-29",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/open-source-community-developer-advocate-intern-at-othor-ai-4495377847",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -622,22 +654,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Intern",
-   "company": "Thales",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-10",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-intern-at-thales-4489615629",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Associate QA Lead (Automation)",
    "company": "Origent Technologies",
    "location": "Infopark, Kochi",
@@ -652,6 +668,22 @@
    "source": "Infopark",
    "email": "careers@origent.in",
    "snippet": "Associate QA Lead (Automation) Job Description \u2013 Associate QA Lead (Automation) Position: Associate QA Lead \u2013 Automation Department: Quality Assurance / Engineering Experience: 6\u20139 Years Employment Type: Full-Time Role Overview We"
+  },
+  {
+   "title": "Immediate Opening for Module Lead (Python,Gen Ai)",
+   "company": "Aspire Systems Digital Private Limited",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Python"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "03 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/36/27171",
+   "source": "Infopark",
+   "email": "keerthana.jayaraj@aspiresys.com",
+   "snippet": "Immediate Opening for Module Lead (Python,Gen Ai) Technical Skills Strong programming experience in Python, including OOP, data structures, exception handling, and asynchronous programming. Hands-on experience with Python framewor"
   },
   {
    "title": "Software Engineer-Python",
@@ -702,6 +734,22 @@
    "snippet": ""
   },
   {
+   "title": "Associate Engineer - R01574609",
+   "company": "Brillio",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Junior",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/associate-engineer-r01574609-at-brillio-4495716280",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Python Developer",
    "company": "e-KHOOL",
    "location": "Thiruvananthapuram, Kerala, India",
@@ -729,6 +777,38 @@
    "posted": "2026-11-30",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "SDE-1 (Flutter Developer)",
+   "company": "Refyne India",
+   "location": "Greater Bengaluru Area",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/sde-1-flutter-developer-at-refyne-india-4495475548",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Mobile Application Developer - Flutter",
+   "company": "Unisys",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-mobile-application-developer-flutter-at-unisys-4497632003",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -793,6 +873,22 @@
    "posted": "2026-11-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/jr-232247-flutter-developer-middle-at-customertimes-4494384765",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Software Engineer - II (Flutter Developer)",
+   "company": "GeekyAnts",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-flutter-developer-at-geekyants-4497123516",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -945,6 +1041,22 @@
    "snippet": ""
   },
   {
+   "title": "Immediate Opening for Fullstack AI (Module Lead)",
+   "company": "Aspire Systems Digital Private Limited",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "27 Jan 2027",
+   "url": "https://infopark.in/company-jobs/details/36/27170",
+   "source": "Infopark",
+   "email": "keerthana.jayaraj@aspiresys.com",
+   "snippet": "Immediate Opening for Fullstack AI (Module Lead) Core skills: \u2013 Python (primary backend language) \u2013 Google Cloud Platform (GCP) expertise \u2013 AI/ML experience \u2013 Full-stack capable: React, Next.js (UI/frontend work) \u00b7 Write clean, ef"
+  },
+  {
    "title": "Sr Software Engineer:Required Experience 5+ years",
    "company": "Tech Mahindra",
    "location": "Infopark, Kochi",
@@ -1002,7 +1114,7 @@
     "Full-stack"
    ],
    "posted": "2026-11-27",
-   "last_date": "01 Dec 2026",
+   "last_date": "14 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/251/27063",
    "source": "Infopark",
    "email": "info@empaysoft.com",
@@ -1105,17 +1217,65 @@
    "snippet": ""
   },
   {
-   "title": "Oracle APEX Developer APEX AI:Required Experience 6+ years",
-   "company": "Tech Mahindra",
+   "title": "Backend Developer",
+   "company": "Planet Media India ( PMIN Agency Pvt.Ltd.)",
    "location": "Infopark, Kochi",
    "city": "Kochi",
    "type": "Full-time",
    "stack": [
     "Other"
    ],
-   "posted": "2026-12-02",
-   "last_date": "02 Jan 2027",
-   "url": "https://infopark.in/company-jobs/details/569/27131",
+   "posted": "2026-12-03",
+   "last_date": "31 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/266/27173",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Android Developer",
+   "company": "Aabasoft Technologies India Private Limited",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Mobile"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "25 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/95/27172",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Shopify Developer",
+   "company": "Pueblo Shades Pvt.Ltd",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "12 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/409/27169",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Service Engineer",
+   "company": "Technowave ID Systems PVT.LTD.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "03 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/160/27168",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1129,9 +1289,41 @@
    "stack": [
     "Other"
    ],
+   "posted": "2026-12-03",
+   "last_date": "03 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/312/27159",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Application Security Engineer",
+   "company": "Mozilor Technologies Pvt. Ltd.",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "04 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/333/27152",
+   "source": "Infopark",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Oracle APEX Developer APEX AI:Required Experience 6+ years",
+   "company": "Tech Mahindra",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
    "posted": "2026-12-02",
-   "last_date": "02 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/312/27120",
+   "last_date": "02 Jan 2027",
+   "url": "https://infopark.in/company-jobs/details/569/27131",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1276,22 +1468,6 @@
    "posted": "2026-12-01",
    "last_date": "01 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/312/27107",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Senior Application Security Engineer",
-   "company": "Mozilor Technologies Pvt. Ltd.",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-30",
-   "last_date": "01 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/333/27081",
    "source": "Infopark",
    "email": "",
    "snippet": ""
