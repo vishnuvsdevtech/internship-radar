@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05 12:17 IST",
- "updated_iso": "2026-12-05T12:17:22.469839+05:30",
+ "updated": "2026-12-07 13:41 IST",
+ "updated_iso": "2026-12-07T13:41:14.493690+05:30",
  "counts": {
-  "total": 125,
-  "internships": 38,
-  "kochi": 69
+  "total": 128,
+  "internships": 39,
+  "kochi": 71
  },
  "jobs": [
   {
@@ -270,6 +270,22 @@
    "snippet": "Software Engineer Intern Job Title: Software Engineer Intern Location: Infopark, Kochi Company: TechTaliya Informatics Pvt. Ltd. Position Type: Internship (6 months) Internship Summary: TechTaliya Informatics Pvt. Ltd. is looking "
   },
   {
+   "title": "QA & UX Intern (App Quality)",
+   "company": "Appfide Private Limited",
+   "location": "Kochi, Kerala, India",
+   "city": "Kochi",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-07",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/qa-ux-intern-app-quality-at-appfide-private-limited-4498079704",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Full Stack Developer Intern",
    "company": "Valoriz Digital Pvt. Ltd.",
    "location": "Infopark, Kochi",
@@ -313,22 +329,6 @@
    "posted": "2026-11-22",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/data-analyst-intern-at-natura-x-4493199187",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Software Development Engineer Intern",
-   "company": "LH2 AI Labs",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-04",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-lh2-ai-labs-4496120469",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -398,22 +398,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Engineer Intern",
-   "company": "Bluebex",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-03",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4497118954",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Forward Deployed Engineering Intern",
    "company": "Isomorph AI",
    "location": "Bengaluru, Karnataka, India",
@@ -425,6 +409,38 @@
    "posted": "2026-11-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineering-intern-at-isomorph-ai-4494324451",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Development Engineer Intern",
+   "company": "LH2 AI Labs",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-04",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-lh2-ai-labs-4496120469",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Bluebex",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4497118954",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -782,22 +798,6 @@
    "snippet": ""
   },
   {
-   "title": "Python Developer",
-   "company": "e-KHOOL",
-   "location": "Thiruvananthapuram, Kerala, India",
-   "city": "Trivandrum",
-   "type": "Full-time",
-   "stack": [
-    "Python"
-   ],
-   "posted": "2026-12-02",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/python-developer-at-e-khool-4497299636",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Flutter Developer",
    "company": "Scapia",
    "location": "Bengaluru, Karnataka, India",
@@ -886,9 +886,9 @@
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-12-02",
+   "posted": "2026-12-06",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4497614160",
+   "url": "https://in.linkedin.com/jobs/view/mobile-software-developer-flutter-at-flexiple-4498977150",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -910,22 +910,6 @@
    "snippet": ""
   },
   {
-   "title": "Senior Software Engineer - II (Flutter Developer)",
-   "company": "GeekyAnts",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter"
-   ],
-   "posted": "2026-12-03",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-flutter-developer-at-geekyants-4497123516",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Lead Frontend Developer - Flutter",
    "company": "HDFC Bank",
    "location": "Greater Bengaluru Area",
@@ -937,6 +921,38 @@
    "posted": "2026-11-30",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/lead-frontend-developer-flutter-at-hdfc-bank-4494500847",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Python Developer",
+   "company": "e-KHOOL",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "city": "Trivandrum",
+   "type": "Full-time",
+   "stack": [
+    "Python"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/python-developer-at-e-khool-4497299636",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Software Engineer - II (Flutter Developer)",
+   "company": "GeekyAnts",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-flutter-developer-at-geekyants-4497123516",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1071,6 +1087,22 @@
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
+  },
+  {
+   "title": ".NET & Angular Software Developer",
+   "company": "Onesoft Technologies LLP",
+   "location": "Infopark, Kochi",
+   "city": "Kochi",
+   "type": "Full-time",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-12-05",
+   "last_date": "15 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/412/27219",
+   "source": "Infopark",
+   "email": "admin@onesoftapps.com",
+   "snippet": "is looking for a responsible, sincere and motivated Software Developer to join our team at Infopark, Kochi. What We're Looking For - Minimum 1 year of ERP/Inventory software development experience. - Strong knowledge of Angular an"
   },
   {
    "title": "Immediate Opening for Fullstack AI (Module Lead)",
@@ -1257,9 +1289,9 @@
    "stack": [
     "Other"
    ],
-   "posted": "2026-12-05",
-   "last_date": "06 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/333/27212",
+   "posted": "2026-12-06",
+   "last_date": "07 Dec 2026",
+   "url": "https://infopark.in/company-jobs/details/333/27226",
    "source": "Infopark",
    "email": "",
    "snippet": ""
@@ -1338,7 +1370,7 @@
     "Other"
    ],
    "posted": "2026-12-04",
-   "last_date": "05 Dec 2026",
+   "last_date": "06 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/312/27184",
    "source": "Infopark",
    "email": "",
@@ -1932,6 +1964,22 @@
    "posted": "2026-11-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/frontend-developer-at-bajaj-broking-4493019174",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Varicash",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-05",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4497757189",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
