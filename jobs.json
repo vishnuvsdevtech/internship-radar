@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 13:41 IST",
- "updated_iso": "2026-12-07T13:41:14.493690+05:30",
+ "updated": "2026-12-08 10:48 IST",
+ "updated_iso": "2026-12-08T10:48:04.673764+05:30",
  "counts": {
   "total": 128,
   "internships": 39,
@@ -1937,6 +1937,22 @@
    "snippet": ""
   },
   {
+   "title": "Software Engineer",
+   "company": "Varicash",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-05",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4497757189",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineer - Mobile App Development",
    "company": "YouTrip",
    "location": "Bengaluru, Karnataka, India",
@@ -1964,22 +1980,6 @@
    "posted": "2026-11-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/frontend-developer-at-bajaj-broking-4493019174",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Software Engineer",
-   "company": "Varicash",
-   "location": "Bengaluru East, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-05",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4497757189",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
