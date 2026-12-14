@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11 19:11 IST",
- "updated_iso": "2026-12-11T19:11:25.850897+05:30",
+ "updated": "2026-12-14 19:23 IST",
+ "updated_iso": "2026-12-14T19:23:59.636509+05:30",
  "counts": {
-  "total": 136,
-  "internships": 45,
+  "total": 144,
+  "internships": 48,
   "kochi": 72
  },
  "jobs": [
@@ -365,6 +365,38 @@
    "snippet": ""
   },
   {
+   "title": "Intern-Engineering (VA)",
+   "company": "AI Accountant",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-engineering-va-at-ai-accountant-4501949460",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineering Intern (AI & Full-Stack) \u2013 Remote",
+   "company": "Kovaan",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4499917364",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Intern - Data Analytics",
    "company": "Rolls-Royce",
    "location": "Bengaluru, Karnataka, India",
@@ -413,22 +445,6 @@
    "snippet": ""
   },
   {
-   "title": "Intern \u2013 Risk Automation & Process Engineering",
-   "company": "Cashfree",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-11",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/intern-%E2%80%93-risk-automation-process-engineering-at-cashfree-4500134530",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Cybersecurity Software Intern",
    "company": "Wityliti",
    "location": "Bengaluru, Karnataka, India",
@@ -445,6 +461,22 @@
    "snippet": ""
   },
   {
+   "title": "Software Engineer Intern",
+   "company": "IBM",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-ibm-4499960921",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Cloud Platform Engineer Intern (India)",
    "company": "SambaNova",
    "location": "Bengaluru, Karnataka, India",
@@ -456,6 +488,22 @@
    "posted": "2026-12-07",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-intern-india-at-sambanova-4497537597",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern \u2013 Risk Automation & Process Engineering",
+   "company": "Cashfree",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-11",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-%E2%80%93-risk-automation-process-engineering-at-cashfree-4500134530",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -893,22 +941,6 @@
    "snippet": ""
   },
   {
-   "title": "Flutter Developer",
-   "company": "Scapia",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter"
-   ],
-   "posted": "2026-11-30",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "SDE-1 (Flutter Developer)",
    "company": "Refyne India",
    "location": "Greater Bengaluru Area",
@@ -936,6 +968,71 @@
    "posted": "2026-12-02",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-mobile-application-developer-flutter-at-unisys-4497632003",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutter Mobile App Developer",
+   "company": "Gradiante Creative Services",
+   "location": "Greater Bengaluru Area",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-13",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-mobile-app-developer-at-gradiante-creative-services-4499901166",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Mobile Developer(Flutter)",
+   "company": "Birlasoft",
+   "location": "Greater Bengaluru Area",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-08",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/mobile-developer-flutter-at-birlasoft-4498677709",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
+   "company": "Extreme Networks",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-09",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutter Developer",
+   "company": "Scapia",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1081,23 +1178,6 @@
    "posted": "2026-12-02",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4497287914",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
-   "company": "Extreme Networks",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter",
-    "Full-stack"
-   ],
-   "posted": "2026-11-18",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2032,17 +2112,17 @@
    "snippet": ""
   },
   {
-   "title": "Software Engineer - Mobile App Development",
-   "company": "YouTrip",
+   "title": "Senior Engineer",
+   "company": "Anko GCC",
    "location": "Bengaluru, Karnataka, India",
    "city": "Bangalore",
    "type": "Full-time",
    "stack": [
     "Other"
    ],
-   "posted": "2026-11-30",
+   "posted": "2026-12-14",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-mobile-app-development-at-youtrip-4496316150",
+   "url": "https://in.linkedin.com/jobs/view/senior-engineer-at-anko-gcc-4500952294",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2064,22 +2144,6 @@
    "snippet": ""
   },
   {
-   "title": "App Developer",
-   "company": "Lane",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-10",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/app-developer-at-lane-4498731589",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Staff Mobile Engineer (Engineer, Mobile - 5)",
    "company": "Tide",
    "location": "Greater Bengaluru Area",
@@ -2091,6 +2155,70 @@
    "posted": "2026-12-04",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/staff-mobile-engineer-engineer-mobile-5-at-tide-4486981018",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Mobile Engineer",
+   "company": "Glomo",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/mobile-engineer-at-glomo-4496360842",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Founding Frontend Engineer",
+   "company": "Mochatrade",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-04",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/founding-frontend-engineer-at-mochatrade-4495778882",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer - Mobile App Development",
+   "company": "YouTrip",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-11-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-mobile-app-development-at-youtrip-4496316150",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "App Developer",
+   "company": "Lane",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-10",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/app-developer-at-lane-4498731589",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
