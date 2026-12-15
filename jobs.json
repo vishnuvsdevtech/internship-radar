@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14 19:23 IST",
- "updated_iso": "2026-12-14T19:23:59.636509+05:30",
+ "updated": "2026-12-15 23:11 IST",
+ "updated_iso": "2026-12-15T23:11:33.780200+05:30",
  "counts": {
-  "total": 144,
+  "total": 147,
   "internships": 48,
   "kochi": 72
  },
@@ -821,9 +821,9 @@
    "stack": [
     "Other"
    ],
-   "posted": "2026-11-19",
+   "posted": "2026-12-15",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/qa-intern-at-hancod-4492139281",
+   "url": "https://in.linkedin.com/jobs/view/qa-intern-at-hancod-4501454634",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -925,6 +925,22 @@
    "snippet": ""
   },
   {
+   "title": "Mobile App Developer - Senior Associate",
+   "company": "PwC Acceleration Center India",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Junior",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-10",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/mobile-app-developer-senior-associate-at-pwc-acceleration-center-india-4498772204",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Associate Engineer - R01574609",
    "company": "Brillio",
    "location": "Bengaluru, Karnataka, India",
@@ -941,17 +957,17 @@
    "snippet": ""
   },
   {
-   "title": "SDE-1 (Flutter Developer)",
-   "company": "Refyne India",
-   "location": "Greater Bengaluru Area",
+   "title": "Flutter Developer",
+   "company": "Network People Services Technologies Ltd. (NPST- Banking and Payment Solutions)",
+   "location": "Bengaluru, Karnataka, India",
    "city": "Bangalore",
    "type": "Full-time",
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-12-03",
+   "posted": "2026-12-15",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/sde-1-flutter-developer-at-refyne-india-4495475548",
+   "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-network-people-services-technologies-ltd-npst-banking-and-payment-solutions-4500381948",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1017,6 +1033,39 @@
    "posted": "2026-12-09",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Full Stack Engineer (Flutter + Go/Rust) \u2013 Wearables",
+   "company": "Recro",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-flutter-%2B-go-rust-%E2%80%93-wearables-at-recro-4500948841",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "SDE-1 (Flutter Developer)",
+   "company": "Refyne India",
+   "location": "Greater Bengaluru Area",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-03",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/sde-1-flutter-developer-at-refyne-india-4495475548",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2144,6 +2193,22 @@
    "snippet": ""
   },
   {
+   "title": "Founding Frontend Engineer",
+   "company": "Mochatrade",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-04",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/founding-frontend-engineer-at-mochatrade-4495778882",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Staff Mobile Engineer (Engineer, Mobile - 5)",
    "company": "Tide",
    "location": "Greater Bengaluru Area",
@@ -2171,22 +2236,6 @@
    "posted": "2026-11-30",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/mobile-engineer-at-glomo-4496360842",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Founding Frontend Engineer",
-   "company": "Mochatrade",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-04",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/founding-frontend-engineer-at-mochatrade-4495778882",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
