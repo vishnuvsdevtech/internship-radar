@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15 23:11 IST",
- "updated_iso": "2026-12-15T23:11:33.780200+05:30",
+ "updated": "2026-12-16 19:33 IST",
+ "updated_iso": "2026-12-16T19:33:16.774868+05:30",
  "counts": {
-  "total": 147,
-  "internships": 48,
+  "total": 150,
+  "internships": 49,
   "kochi": 72
  },
  "jobs": [
@@ -349,22 +349,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Development Engineer \u2013 Intern",
-   "company": "CLO Virtual Fashion",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-09",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-intern-at-clo-virtual-fashion-4499329798",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Intern-Engineering (VA)",
    "company": "AI Accountant",
    "location": "Bengaluru, Karnataka, India",
@@ -376,6 +360,22 @@
    "posted": "2026-12-14",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/intern-engineering-va-at-ai-accountant-4501949460",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Development Engineer \u2013 Intern",
+   "company": "CLO Virtual Fashion",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-16",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-intern-at-clo-virtual-fashion-4503088337",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -397,22 +397,6 @@
    "snippet": ""
   },
   {
-   "title": "Intern - Data Analytics",
-   "company": "Rolls-Royce",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-10",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/intern-data-analytics-at-rolls-royce-4499707143",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineer Intern",
    "company": "Weekday (YC W21)",
    "location": "Bengaluru, Karnataka, India",
@@ -429,22 +413,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Intern",
-   "company": "Thales",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-02",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-intern-at-thales-4489615629",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Cybersecurity Software Intern",
    "company": "Wityliti",
    "location": "Bengaluru, Karnataka, India",
@@ -456,6 +424,54 @@
    "posted": "2026-12-11",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/cybersecurity-software-intern-at-wityliti-4501323539",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Internship Trainee - Data Infrastructure",
+   "company": "Motorola Solutions",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-15",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/internship-trainee-data-infrastructure-at-motorola-solutions-4502696654",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern - Data Analytics",
+   "company": "Rolls-Royce",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-10",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-data-analytics-at-rolls-royce-4499707143",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Intern",
+   "company": "Thales",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-intern-at-thales-4489615629",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -958,6 +974,22 @@
   },
   {
    "title": "Flutter Developer",
+   "company": "Scapia",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-16",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutter Developer",
    "company": "Network People Services Technologies Ltd. (NPST- Banking and Payment Solutions)",
    "location": "Bengaluru, Karnataka, India",
    "city": "Bangalore",
@@ -968,22 +1000,6 @@
    "posted": "2026-12-15",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-network-people-services-technologies-ltd-npst-banking-and-payment-solutions-4500381948",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Senior Mobile Application Developer - Flutter",
-   "company": "Unisys",
-   "location": "Bengaluru East, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter"
-   ],
-   "posted": "2026-12-02",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/senior-mobile-application-developer-flutter-at-unisys-4497632003",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1021,23 +1037,6 @@
    "snippet": ""
   },
   {
-   "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
-   "company": "Extreme Networks",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter",
-    "Full-stack"
-   ],
-   "posted": "2026-12-09",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Full Stack Engineer (Flutter + Go/Rust) \u2013 Wearables",
    "company": "Recro",
    "location": "Bengaluru, Karnataka, India",
@@ -1055,6 +1054,55 @@
    "snippet": ""
   },
   {
+   "title": "Team Lead Flutter (UPI Development)",
+   "company": "Network People Services Technologies Ltd. (NPST- Banking and Payment Solutions)",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-15",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/team-lead-flutter-upi-development-at-network-people-services-technologies-ltd-npst-banking-and-payment-solutions-4490863896",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Mobile Application Developer - Flutter",
+   "company": "Unisys",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-02",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-mobile-application-developer-flutter-at-unisys-4497632003",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
+   "company": "Extreme Networks",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-09",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "SDE-1 (Flutter Developer)",
    "company": "Refyne India",
    "location": "Greater Bengaluru Area",
@@ -1066,22 +1114,6 @@
    "posted": "2026-12-03",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/sde-1-flutter-developer-at-refyne-india-4495475548",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Flutter Developer",
-   "company": "Scapia",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter"
-   ],
-   "posted": "2026-11-30",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2193,6 +2225,38 @@
    "snippet": ""
   },
   {
+   "title": "Senior Lead Engineer - R01573821",
+   "company": "Brillio",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-09",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-lead-engineer-r01573821-at-brillio-4497961387",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Varicash",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4501263047",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Founding Frontend Engineer",
    "company": "Mochatrade",
    "location": "Bengaluru, Karnataka, India",
@@ -2268,22 +2332,6 @@
    "posted": "2026-12-10",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/app-developer-at-lane-4498731589",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Software Engineer",
-   "company": "Varicash",
-   "location": "Bengaluru East, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-05",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4497757189",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
