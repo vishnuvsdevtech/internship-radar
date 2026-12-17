@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 19:33 IST",
- "updated_iso": "2026-12-16T19:33:16.774868+05:30",
+ "updated": "2026-12-17 10:13 IST",
+ "updated_iso": "2026-12-17T10:13:44.380653+05:30",
  "counts": {
   "total": 150,
   "internships": 49,
@@ -365,22 +365,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Development Engineer \u2013 Intern",
-   "company": "CLO Virtual Fashion",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-16",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-intern-at-clo-virtual-fashion-4503088337",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineering Intern (AI & Full-Stack) \u2013 Remote",
    "company": "Kovaan",
    "location": "Bengaluru, Karnataka, India",
@@ -445,6 +429,38 @@
    "snippet": ""
   },
   {
+   "title": "Cloud Platform Engineer Intern (India)",
+   "company": "sambanova",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-07",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-intern-india-at-sambanova-4497537597",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Development Engineer \u2013 Intern",
+   "company": "CLO Virtual Fashion",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-16",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-intern-at-clo-virtual-fashion-4503088337",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Intern - Data Analytics",
    "company": "Rolls-Royce",
    "location": "Bengaluru, Karnataka, India",
@@ -488,22 +504,6 @@
    "posted": "2026-12-14",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-ibm-4499960921",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Cloud Platform Engineer Intern (India)",
-   "company": "SambaNova",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-07",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-intern-india-at-sambanova-4497537597",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1037,6 +1037,23 @@
    "snippet": ""
   },
   {
+   "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
+   "company": "Extreme Networks",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-09",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Full Stack Engineer (Flutter + Go/Rust) \u2013 Wearables",
    "company": "Recro",
    "location": "Bengaluru, Karnataka, India",
@@ -1081,23 +1098,6 @@
    "posted": "2026-12-02",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-mobile-application-developer-flutter-at-unisys-4497632003",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Full Stack Developer- GoLang + Flutter | Frontend & Backend Development",
-   "company": "Extreme Networks",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter",
-    "Full-stack"
-   ],
-   "posted": "2026-12-09",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/full-stack-developer-golang-%2B-flutter-frontend-backend-development-at-extreme-networks-4482511380",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
