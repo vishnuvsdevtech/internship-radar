@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17 10:13 IST",
- "updated_iso": "2026-12-17T10:13:44.380653+05:30",
+ "updated": "2026-12-19 13:55 IST",
+ "updated_iso": "2026-12-19T13:55:31.721256+05:30",
  "counts": {
-  "total": 150,
-  "internships": 49,
+  "total": 156,
+  "internships": 51,
   "kochi": 72
  },
  "jobs": [
@@ -365,22 +365,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Engineering Intern (AI & Full-Stack) \u2013 Remote",
-   "company": "Kovaan",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-14",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4499917364",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineer Intern",
    "company": "Weekday (YC W21)",
    "location": "Bengaluru, Karnataka, India",
@@ -392,6 +376,70 @@
    "posted": "2026-12-09",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Cloud Platform Engineer Intern (India)",
+   "company": "sambanova",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-07",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-intern-india-at-sambanova-4497537597",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+   "company": "Google",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-10",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-english-at-google-4498393620",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern - FIX Onboarding Electronic Trading Engineer",
+   "company": "BestEx Research",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-05",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-fix-onboarding-electronic-trading-engineer-at-bestex-research-4497755501",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineering Intern (AI & Full-Stack) \u2013 Remote",
+   "company": "Kovaan",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4499917364",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -424,22 +472,6 @@
    "posted": "2026-12-15",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/internship-trainee-data-infrastructure-at-motorola-solutions-4502696654",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Cloud Platform Engineer Intern (India)",
-   "company": "sambanova",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-07",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-intern-india-at-sambanova-4497537597",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -990,6 +1022,22 @@
   },
   {
    "title": "Flutter Developer",
+   "company": "HuntingCube",
+   "location": "Bengaluru East, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-17",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-huntingcube-4503752599",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutter Developer",
    "company": "Network People Services Technologies Ltd. (NPST- Banking and Payment Solutions)",
    "location": "Bengaluru, Karnataka, India",
    "city": "Bangalore",
@@ -1000,6 +1048,22 @@
    "posted": "2026-12-15",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-network-people-services-technologies-ltd-npst-banking-and-payment-solutions-4500381948",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Frontend - Flutter_107422",
+   "company": "MyCareernet",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-18",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/frontend-flutter-107422-at-mycareernet-4502512775",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1016,6 +1080,22 @@
    "posted": "2026-12-13",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-mobile-app-developer-at-gradiante-creative-services-4499901166",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Software Engineer II (Flutter Developer)",
+   "company": "GeekyAnts",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-18",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-flutter-developer-at-geekyants-4502986500",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2220,6 +2300,22 @@
    "posted": "2026-12-08",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-frontend-developer-at-bajaj-broking-4499872885",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "GeekyAnts",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-18",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-geekyants-4503978288",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
