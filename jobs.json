@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20 12:53 IST",
- "updated_iso": "2026-12-20T12:53:11.425676+05:30",
+ "updated": "2026-12-21 19:18 IST",
+ "updated_iso": "2026-12-21T19:18:04.666539+05:30",
  "counts": {
-  "total": 156,
-  "internships": 51,
+  "total": 160,
+  "internships": 53,
   "kochi": 72
  },
  "jobs": [
@@ -365,6 +365,22 @@
    "snippet": ""
   },
   {
+   "title": "Forward Deployed Engineer Intern",
+   "company": "ValueNexus",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-21",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-valuenexus-4503663629",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineer Intern",
    "company": "Weekday (YC W21)",
    "location": "Bengaluru, Karnataka, India",
@@ -376,6 +392,22 @@
    "posted": "2026-12-09",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer (CPD) - Winter Intern",
+   "company": "Rubrik",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-19",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-cpd-winter-intern-at-rubrik-4464058017",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1053,6 +1085,22 @@
    "snippet": ""
   },
   {
+   "title": "Senior Flutter Developer",
+   "company": "Welocity.ai",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-21",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-flutter-developer-at-welocity-ai-4502846912",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Frontend - Flutter_107422",
    "company": "MyCareernet",
    "location": "Bengaluru, Karnataka, India",
@@ -1096,6 +1144,23 @@
    "posted": "2026-12-18",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-flutter-developer-at-geekyants-4502986500",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutter & React Developer",
+   "company": "Truelancer Staffing",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-21",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4504801426",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1322,23 +1387,6 @@
    "posted": "2026-11-25",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-flutter-developer-ui-development-or-golang-backend-at-extreme-networks-4494909676",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Flutter & React Developer",
-   "company": "Truelancer Staffing",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter",
-    "Full-stack"
-   ],
-   "posted": "2026-12-02",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4497287914",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2273,22 +2321,6 @@
    "snippet": ""
   },
   {
-   "title": "Senior Engineer",
-   "company": "Anko GCC",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-14",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/senior-engineer-at-anko-gcc-4500952294",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Senior Frontend Developer",
    "company": "Bajaj Broking",
    "location": "Bangalore Urban, Karnataka, India",
@@ -2316,6 +2348,38 @@
    "posted": "2026-12-18",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-geekyants-4503978288",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Full Stack Engineer",
+   "company": "GenoAI Software Private Limited",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-12-21",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-genoai-software-private-limited-4503629895",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Engineer",
+   "company": "Anko GCC",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-engineer-at-anko-gcc-4500952294",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
