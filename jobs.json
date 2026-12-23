@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22 13:46 IST",
- "updated_iso": "2026-12-22T13:46:04.410452+05:30",
+ "updated": "2026-12-23 19:32 IST",
+ "updated_iso": "2026-12-23T19:32:40.654912+05:30",
  "counts": {
-  "total": 162,
-  "internships": 54,
+  "total": 164,
+  "internships": 55,
   "kochi": 72
  },
  "jobs": [
@@ -317,6 +317,22 @@
    "snippet": ""
   },
   {
+   "title": "Data Annotation Intern \u2013 Malayalam",
+   "company": "Scry AI",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "city": "Trivandrum",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-10",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/data-annotation-intern-%E2%80%93-malayalam-at-scry-ai-4498710206",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Flutter Developer Intern",
    "company": "Hancod",
    "location": "Perintalmanna, Kerala, India",
@@ -365,22 +381,6 @@
    "snippet": ""
   },
   {
-   "title": "Forward Deployed Engineer Intern",
-   "company": "ValueNexus",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-21",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-valuenexus-4503663629",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineer Intern",
    "company": "Weekday (YC W21)",
    "location": "Bengaluru, Karnataka, India",
@@ -424,6 +424,22 @@
    "posted": "2026-12-19",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-cpd-winter-intern-at-rubrik-4464058017",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Forward Deployed Engineer Intern",
+   "company": "ValueNexus",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-21",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-intern-at-valuenexus-4503663629",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1053,6 +1069,22 @@
    "snippet": ""
   },
   {
+   "title": "Senior Flutter Developer",
+   "company": "SmartQ",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-23",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-flutter-developer-at-smartq-4504663166",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Flutter Developer",
    "company": "Scapia",
    "location": "Bengaluru, Karnataka, India",
@@ -1061,7 +1093,7 @@
    "stack": [
     "Flutter"
    ],
-   "posted": "2026-12-16",
+   "posted": "2026-12-22",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/flutter-developer-at-scapia-4490259443",
    "source": "LinkedIn",
@@ -1165,6 +1197,23 @@
    "snippet": ""
   },
   {
+   "title": "Flutter & React Developer",
+   "company": "Truelancer Staffing",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter",
+    "Full-stack"
+   ],
+   "posted": "2026-12-23",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4505949121",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Senior Software Engineer II (Flutter Developer)",
    "company": "GeekyAnts",
    "location": "Bengaluru, Karnataka, India",
@@ -1176,23 +1225,6 @@
    "posted": "2026-12-18",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-ii-flutter-developer-at-geekyants-4502986500",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Flutter & React Developer",
-   "company": "Truelancer Staffing",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter",
-    "Full-stack"
-   ],
-   "posted": "2026-12-21",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/flutter-react-developer-at-truelancer-staffing-4504801426",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2369,17 +2401,17 @@
    "snippet": ""
   },
   {
-   "title": "Senior Frontend Developer",
-   "company": "Bajaj Broking",
-   "location": "Bangalore Urban, Karnataka, India",
+   "title": "Software Engineer",
+   "company": "Varicash",
+   "location": "Bengaluru East, Karnataka, India",
    "city": "Bangalore",
    "type": "Full-time",
    "stack": [
     "Other"
    ],
-   "posted": "2026-12-08",
+   "posted": "2026-12-23",
    "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/senior-frontend-developer-at-bajaj-broking-4499872885",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4504673819",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2396,6 +2428,22 @@
    "posted": "2026-12-21",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-genoai-software-private-limited-4503629895",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Senior Frontend Developer",
+   "company": "Bajaj Broking",
+   "location": "Bangalore Urban, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-08",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-frontend-developer-at-bajaj-broking-4499872885",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2444,22 +2492,6 @@
    "posted": "2026-12-09",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/senior-lead-engineer-r01573821-at-brillio-4497961387",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Software Engineer",
-   "company": "Varicash",
-   "location": "Bengaluru East, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-14",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-at-varicash-4501263047",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
