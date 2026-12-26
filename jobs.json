@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 19:32 IST",
- "updated_iso": "2026-12-23T19:32:40.654912+05:30",
+ "updated": "2026-12-26 17:58 IST",
+ "updated_iso": "2026-12-26T17:58:25.922037+05:30",
  "counts": {
   "total": 164,
   "internships": 55,
@@ -381,22 +381,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Engineer Intern",
-   "company": "Weekday (YC W21)",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-09",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Intern (Software Engineer)",
    "company": "Curriculum Associates",
    "location": "Bengaluru, Karnataka, India",
@@ -424,6 +408,22 @@
    "posted": "2026-12-19",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-cpd-winter-intern-at-rubrik-4464058017",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Weekday (YC W21)",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-09",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-weekday-yc-w21-4453416357",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
