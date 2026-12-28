@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27 12:58 IST",
- "updated_iso": "2026-12-27T12:58:04.569589+05:30",
+ "updated": "2026-12-28 23:00 IST",
+ "updated_iso": "2026-12-28T23:00:38.716766+05:30",
  "counts": {
-  "total": 164,
-  "internships": 56,
+  "total": 166,
+  "internships": 57,
   "kochi": 72
  },
  "jobs": [
@@ -365,38 +365,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Intern",
-   "company": "ReOrbit",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-24",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-intern-at-reorbit-4504242024",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Intern-Engineering (VA)",
-   "company": "AI Accountant",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-14",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/intern-engineering-va-at-ai-accountant-4501949460",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Intern (Software Engineer)",
    "company": "Curriculum Associates",
    "location": "Bengaluru, Karnataka, India",
@@ -429,6 +397,22 @@
    "snippet": ""
   },
   {
+   "title": "Software Developer Intern",
+   "company": "Brazen Group",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-28",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-developer-intern-at-brazen-group-4505006323",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineer (CPD) - Winter Intern",
    "company": "Rubrik",
    "location": "Bengaluru, Karnataka, India",
@@ -440,6 +424,38 @@
    "posted": "2026-12-19",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-cpd-winter-intern-at-rubrik-4464058017",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Intern",
+   "company": "ReOrbit",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-24",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-intern-at-reorbit-4504242024",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern-Engineering (VA)",
+   "company": "AI Accountant",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-14",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-engineering-va-at-ai-accountant-4501949460",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1149,22 +1165,6 @@
    "snippet": ""
   },
   {
-   "title": "Flutterflow Developer",
-   "company": "VAYUZ Technologies",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter"
-   ],
-   "posted": "2026-12-22",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/flutterflow-developer-at-vayuz-technologies-4503169219",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Senior Flutter Developer",
    "company": "Welocity.ai",
    "location": "Bengaluru, Karnataka, India",
@@ -1192,6 +1192,22 @@
    "posted": "2026-12-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/frontend-flutter-107422-at-mycareernet-4502512775",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Flutterflow Developer",
+   "company": "VAYUZ Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Flutter"
+   ],
+   "posted": "2026-12-22",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/flutterflow-developer-at-vayuz-technologies-4503169219",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2417,6 +2433,38 @@
    "snippet": ""
   },
   {
+   "title": "Senior Software Engineer",
+   "company": "Otavo.ai",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-28",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-at-otavo-ai-4506810104",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Sr. Software Engineer - Mobile App Development",
+   "company": "GE HealthCare",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-19",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-mobile-app-development-at-ge-healthcare-4480114980",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Full Stack Engineer",
    "company": "GenoAI Software Private Limited",
    "location": "Bengaluru, Karnataka, India",
@@ -2620,22 +2668,6 @@
    "posted": "2026-11-14",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/mobile-app-developer-remote-at-rightangled-4482850985",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Mobile Application Developer",
-   "company": "IRISS, Inc.",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-12",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/mobile-application-developer-at-iriss-inc-4490506776",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
