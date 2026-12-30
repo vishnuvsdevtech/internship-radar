@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28 23:00 IST",
- "updated_iso": "2026-12-28T23:00:38.716766+05:30",
+ "updated": "2026-12-30 23:41 IST",
+ "updated_iso": "2026-12-30T23:41:08.606601+05:30",
  "counts": {
   "total": 166,
-  "internships": 57,
-  "kochi": 72
+  "internships": 60,
+  "kochi": 71
  },
  "jobs": [
   {
@@ -365,6 +365,38 @@
    "snippet": ""
   },
   {
+   "title": "SDE Intern \u2013 Backend & AI Engineering",
+   "company": "Plum",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Wayfair",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4507387914",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Intern (Software Engineer)",
    "company": "Curriculum Associates",
    "location": "Bengaluru, Karnataka, India",
@@ -392,6 +424,38 @@
    "posted": "2026-12-24",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-intern-at-thales-4489615629",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern - Full stack Development",
+   "company": "Brick & Bolt",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-12-28",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-4505580553",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Bluebex",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-29",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -717,22 +781,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Engineer Intern",
-   "company": "Bluebex",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-03",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4497118954",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Intern Bachelors Software Eng",
    "company": "Honeywell Technologies",
    "location": "Bengaluru, Karnataka, India",
@@ -939,22 +987,6 @@
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
-  },
-  {
-   "title": "Software Functional Support/ Implementer Trainee",
-   "company": "Amplitude Software Systems Pvt Ltd",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Trainee",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-13",
-   "last_date": "13 Dec 2026",
-   "url": "https://infopark.in/company-jobs/details/326/26782",
-   "source": "Infopark",
-   "email": "hr@jupiterbs.com",
-   "snippet": "Software Functional Support/ Implementer Trainee Required Software Functional Support Trainee (Freshers Candidates) in software support, Shipping & Logistics industry knowledge will be preferred. Candidates should be willing to tr"
   },
   {
    "title": "QA Intern",
@@ -1729,22 +1761,6 @@
    "snippet": "React. Js Web Engineer About the Job Build and maintain user journeys for a web portal using React.js and TypeScript. Develop reusable UI components, integrate REST APIs, and deliver responsive, accessible features backed by autom"
   },
   {
-   "title": "Software Development Engineer - Flutter",
-   "company": "McAfee",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Flutter"
-   ],
-   "posted": "2026-11-13",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-development-engineer-flutter-at-mcafee-4457144866",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Senior Application Security Engineer",
    "company": "Mozilor Technologies Pvt. Ltd.",
    "location": "Infopark, Kochi",
@@ -2401,6 +2417,22 @@
    "snippet": ""
   },
   {
+   "title": "Full Stack Engineer",
+   "company": "GenoAI Software Private Limited",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Full-time",
+   "stack": [
+    "Full-stack"
+   ],
+   "posted": "2026-12-21",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-genoai-software-private-limited-4503629895",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
    "title": "Software Engineer - Mobile App Development",
    "company": "YouTrip",
    "location": "Bengaluru, Karnataka, India",
@@ -2460,22 +2492,6 @@
    "posted": "2026-12-19",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/sr-software-engineer-mobile-app-development-at-ge-healthcare-4480114980",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Full Stack Engineer",
-   "company": "GenoAI Software Private Limited",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Full-stack"
-   ],
-   "posted": "2026-12-21",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-genoai-software-private-limited-4503629895",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -2652,22 +2668,6 @@
    "posted": "2026-11-20",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-frontend-engineer-ii-at-blitz-4491808735",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Mobile App Developer (Remote)",
-   "company": "Rightangled",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-14",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/mobile-app-developer-remote-at-rightangled-4482850985",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
