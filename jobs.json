@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30 23:41 IST",
- "updated_iso": "2026-12-30T23:41:08.606601+05:30",
+ "updated": "2026-12-31 12:33 IST",
+ "updated_iso": "2026-12-31T12:33:18.419109+05:30",
  "counts": {
-  "total": 166,
-  "internships": 60,
-  "kochi": 71
+  "total": 163,
+  "internships": 61,
+  "kochi": 67
  },
  "jobs": [
   {
@@ -365,38 +365,6 @@
    "snippet": ""
   },
   {
-   "title": "SDE Intern \u2013 Backend & AI Engineering",
-   "company": "Plum",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-30",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Software Engineer Intern",
-   "company": "Wayfair",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-30",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4507387914",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Intern (Software Engineer)",
    "company": "Curriculum Associates",
    "location": "Bengaluru, Karnataka, India",
@@ -461,22 +429,6 @@
    "snippet": ""
   },
   {
-   "title": "Software Developer Intern",
-   "company": "Brazen Group",
-   "location": "Bengaluru, Karnataka, India",
-   "city": "Bangalore",
-   "type": "Internship",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-12-28",
-   "last_date": "",
-   "url": "https://in.linkedin.com/jobs/view/software-developer-intern-at-brazen-group-4505006323",
-   "source": "LinkedIn",
-   "email": "",
-   "snippet": ""
-  },
-  {
    "title": "Software Engineer (CPD) - Winter Intern",
    "company": "Rubrik",
    "location": "Bengaluru, Karnataka, India",
@@ -488,6 +440,70 @@
    "posted": "2026-12-19",
    "last_date": "",
    "url": "https://in.linkedin.com/jobs/view/software-engineer-cpd-winter-intern-at-rubrik-4464058017",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Intern - Associate Data Analyst",
+   "company": "Labcorp",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/intern-associate-data-analyst-at-labcorp-4498818514",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "SDE Intern \u2013 Backend & AI Engineering",
+   "company": "Plum",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Wayfair",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-30",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-engineer-intern-at-wayfair-4507387914",
+   "source": "LinkedIn",
+   "email": "",
+   "snippet": ""
+  },
+  {
+   "title": "Software Developer Intern",
+   "company": "Brazen Group",
+   "location": "Bengaluru, Karnataka, India",
+   "city": "Bangalore",
+   "type": "Internship",
+   "stack": [
+    "Other"
+   ],
+   "posted": "2026-12-28",
+   "last_date": "",
+   "url": "https://in.linkedin.com/jobs/view/software-developer-intern-at-brazen-group-4505006323",
    "source": "LinkedIn",
    "email": "",
    "snippet": ""
@@ -1729,38 +1745,6 @@
    "snippet": "Role: React Native Developers Experience : 6 + Yrs Job Purpose To realise the detailed design through programming and configuration and provide guidance and mentoring to other software developers Job Responsibilities *Produce work"
   },
   {
-   "title": "Senior React Native Engineer",
-   "company": "Simelabs - An Astek Company",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Full-stack"
-   ],
-   "posted": "2026-11-15",
-   "last_date": "22 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/378/26806",
-   "source": "Infopark",
-   "email": "hr@simelabs.com",
-   "snippet": "Senior React Native Engineer About the Job Build and maintain production mobile features using React Native and TypeScript for iOS and Android. Contribute to mobile design decisions, review code, and work with backend and QA engin"
-  },
-  {
-   "title": "React. Js Web Engineer",
-   "company": "Simelabs - An Astek Company",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Full-stack"
-   ],
-   "posted": "2026-11-15",
-   "last_date": "22 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/378/26803",
-   "source": "Infopark",
-   "email": "hr@simelabs.com",
-   "snippet": "React. Js Web Engineer About the Job Build and maintain user journeys for a web portal using React.js and TypeScript. Develop reusable UI components, integrate REST APIs, and deliver responsive, accessible features backed by autom"
-  },
-  {
    "title": "Senior Application Security Engineer",
    "company": "Mozilor Technologies Pvt. Ltd.",
    "location": "Infopark, Kochi",
@@ -2380,38 +2364,6 @@
    "posted": "2026-11-16",
    "last_date": "31 Dec 2026",
    "url": "https://infopark.in/company-jobs/details/438/26823",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Senior DevSecOps Engineer",
-   "company": "Simelabs - An Astek Company",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-15",
-   "last_date": "22 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/378/26807",
-   "source": "Infopark",
-   "email": "",
-   "snippet": ""
-  },
-  {
-   "title": "Devops Engineer",
-   "company": "Simelabs - An Astek Company",
-   "location": "Infopark, Kochi",
-   "city": "Kochi",
-   "type": "Full-time",
-   "stack": [
-    "Other"
-   ],
-   "posted": "2026-11-15",
-   "last_date": "22 Nov 2026",
-   "url": "https://infopark.in/company-jobs/details/378/26805",
    "source": "Infopark",
    "email": "",
    "snippet": ""
